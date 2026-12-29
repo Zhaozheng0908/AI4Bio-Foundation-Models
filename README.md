@@ -16,7 +16,7 @@ Building upon my PhD training in Biostatistics and research experience in single
 
 - Develop a mathematical and computational understanding of modern deep learning architectures.
 - Implement neural networks, autoencoders, variational autoencoders, and transformers from scratch.
-- Explore pretrained biological foundation models, including scGPT, Geneformer, and AlphaGenome.
+- Explore pretrained biological foundation models, including scGPT, Geneformer, and AlphaGenome2.
 - Benchmark conventional statistical methods against deep learning and pretrained cellular representations.
 - Investigate model generalization, biological conservation, uncertainty, and computational efficiency.
 - Develop scientific AI agents for reproducible biological data analysis.
@@ -63,6 +63,7 @@ Develop a reproducible framework for comparing:
 - PCA and conventional machine learning
 - Multilayer perceptrons
 - Autoencoders and VAEs
+- AlphaGenome2
 - scVI
 - scGPT
 - Geneformer
