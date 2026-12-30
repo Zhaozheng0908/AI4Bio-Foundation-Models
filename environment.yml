@@ -1,0 +1,19 @@
+# Starter educational environment; versions are not yet validated or locked.
+# Foundation-model-specific dependencies will be documented separately.
+name: ai4bio
+channels:
+  - conda-forge
+dependencies:
+  - python=3.11
+  - pip
+  - numpy
+  - scipy
+  - pandas
+  - matplotlib
+  - scikit-learn
+  - anndata
+  - scanpy
+  - jupyterlab
+  - pytest
+  - pip:
+      - torch

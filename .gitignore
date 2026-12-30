@@ -8,3 +8,8 @@ checkpoints/
 *.h5ad
 *.pt
 *.pth
+# Local artifacts and credentials
+*.ckpt
+*.safetensors
+*.pyc
+.pytest_cache/

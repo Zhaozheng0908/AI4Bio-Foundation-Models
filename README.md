@@ -16,12 +16,82 @@ Building upon my PhD training in Biostatistics and research experience in single
 
 - Develop a mathematical and computational understanding of modern deep learning architectures.
 - Implement neural networks, autoencoders, variational autoencoders, and transformers from scratch.
-- Explore pretrained biological foundation models, including scGPT, Geneformer, and AlphaGenome2.
+- Explore pretrained biological foundation models, including scGPT, Geneformer, and AlphaGenome (the existence and access requirements of a separately named AlphaGenome2 release remain to be verified).
 - Benchmark conventional statistical methods against deep learning and pretrained cellular representations.
 - Investigate model generalization, biological conservation, uncertainty, and computational efficiency.
 - Develop scientific AI agents for reproducible biological data analysis.
 
-[Open the daily learning log](LEARNING_LOG.md) · [Start with Day 1](01-foundations/README.md)
+[Daily learning journals](#learning-journals) · [Start with Day 1](01_Python_PyTorch/Day01_PyTorch_Fundamentals.ipynb)
+
+## Repository Structure
+
+```text
+AI4Bio-Foundation-Models/
+├── README.md
+├── .gitignore
+├── environment.yml
+├── 01_Python_PyTorch/
+│   └── Day01_PyTorch_Fundamentals.ipynb
+├── 02_Data_Preprocessing/
+│   └── Day02_PBMC_AnnData.ipynb
+├── 03_Deep_Learning/
+│   ├── Neural_Networks.ipynb
+│   ├── Backpropagation.ipynb
+│   └── Optimization.ipynb
+├── 04_Generative_Models/
+│   ├── Autoencoder.ipynb
+│   ├── VAE.ipynb
+│   └── scVI.ipynb
+├── 05_Transformers/
+│   ├── Self_Attention.ipynb
+│   └── Transformer_From_Scratch.ipynb
+├── 06_scGPT/
+├── 07_Geneformer/
+├── 08_AlphaGenome/
+├── 09_Model_Benchmarking/
+├── 10_AI_Agents/
+├── learning_journal/
+│   ├── 2026-12-28.md
+│   ├── 2026-12-29.md
+│   └── 2026-12-30.md
+├── papers/
+├── figures/
+├── results/
+└── tests/
+```
+
+Empty directories use `.gitkeep` until relevant work is available.
+
+## Learning Journals
+
+| Date | Topic | Notebook | Status |
+| --- | --- | --- | --- |
+| [2026-12-28](learning_journal/2026-12-28.md) | Day 01 — Python, NumPy and PyTorch | [Notebook](01_Python_PyTorch/Day01_PyTorch_Fundamentals.ipynb) | Learning notes; execution pending |
+| [2026-12-29](learning_journal/2026-12-29.md) | Day 02 — AnnData and PBMC preprocessing | [Notebook](02_Data_Preprocessing/Day02_PBMC_AnnData.ipynb) | Learning notes; execution pending |
+| [2026-12-30](learning_journal/2026-12-30.md) | Day 03 — Neural networks and backpropagation | [Notebook](03_Deep_Learning/Backpropagation.ipynb) | Draft; execution pending |
+
+The three linked notebooks contain draft exercises; all other notebooks are explicitly marked as planned placeholders. No experiments or benchmarks are claimed completed. Use synthetic examples by default unless public-data work is permitted. Keep confidential data and model credentials out of the repository.
+
+## Getting Started
+
+The [environment specification](environment.yml) is a starter configuration, not a validated lockfile. Model-specific environments and versions will be documented after access and compatibility checks.
+
+```bash
+conda env create -f environment.yml
+conda activate ai4bio
+jupyter lab
+```
+
+Alternatively, the original Day 1 minimal environment check:
+
+```bash
+python3 -m venv .venv
+source .venv/bin/activate
+python -m pip install numpy torch
+python -c 'import numpy as np, torch; x = torch.from_numpy(np.arange(4)); print(torch.__version__, x @ x)'
+```
+
+Expect the PyTorch version followed by `tensor(14)`. Record versions and observed results in the [Day 1 journal](learning_journal/2026-12-28.md).
 
 ## Learning Roadmap
 
@@ -31,17 +101,26 @@ Building upon my PhD training in Biostatistics and research experience in single
 | Dec 29 | AnnData and sparse matrices | PBMC data preparation |
 | Dec 30 | Neural networks and backpropagation | Manual gradient implementation |
 | Dec 31 | Biological foundation models | Literature review and project design |
-| Jan 1–5 | Deep learning fundamentals | PBMC cell-type classification |
+| Jan 1 | Environment verification and PBMC preprocessing | Reproducible preprocessing |
+| Jan 2 | Neural networks and backpropagation | Manual gradient checks |
+| Jan 3 | PyTorch | Training loops and automatic differentiation |
+| Jan 4 | Multilayer perceptrons | PBMC cell-type classification |
+| Jan 5 | Optimization | Training and validation losses |
 | Jan 6–7 | Autoencoders and VAEs | Cellular representation learning |
 | Jan 8–9 | scVI | Probabilistic modeling and integration |
 | Jan 10 | Review | Documentation and knowledge assessment |
-| Jan 11–14 | Attention and transformers | Transformer implementation |
+| Jan 11 | Sequence models | Sequence representations |
+| Jan 12 | Attention | Scaled dot-product attention |
+| Jan 13 | Transformers | Encoder implementation |
+| Jan 14 | Pretraining | Masking and objectives |
 | Jan 15–16 | scGPT | Pretrained cellular embeddings |
 | Jan 17 | Review | Model evaluation |
 | Jan 18 | Transfer learning | scGPT-based classification |
 | Jan 19–21 | Geneformer | Tokenization, embeddings and model adaptation |
 | Jan 22 | Model benchmarking | Comparative evaluation |
-| Jan 23–26 | AlphaGenome | DNA sequence-to-function prediction |
+| Jan 23 | Genomic language models / AlphaGenome architecture | Literature and task design |
+| Jan 24 | Rest / review | Optional light review |
+| Jan 25–26 | AlphaGenome setup and regulatory genomics | DNA sequence-to-function prediction |
 | Jan 27 | Multimodal AI | Regulatory genomic interpretation |
 | Jan 28–29 | Agentic AI | Scientific workflow automation and evaluation |
 | Jan 30–31 | Project consolidation | Technical report and portfolio |
@@ -63,7 +142,6 @@ Develop a reproducible framework for comparing:
 - PCA and conventional machine learning
 - Multilayer perceptrons
 - Autoencoders and VAEs
-- AlphaGenome2
 - scVI
 - scGPT
 - Geneformer
@@ -139,3 +217,15 @@ PhD-trained biostatistician and computational biologist with research interests 
 ## Project Status
 
 This is an ongoing independent educational portfolio. Planned experiments and completed results are documented separately. No institutional or confidential research data are included.
+
+
+## Legacy Materials
+
+The original [35-day learning log](LEARNING_LOG.md) and module notes remain available for reference. The updated roadmap above supersedes any conflicting dates in that initial checklist.
+
+- [01-foundations](01-foundations/README.md)
+- [02-single-cell](02-single-cell/README.md)
+- [03-regulatory-genomics](03-regulatory-genomics/README.md)
+- [04-scientific-agents](04-scientific-agents/README.md)
+
+These original paths are retained to preserve existing tracked content and links. New work uses the numbered underscore-style folders listed above.
