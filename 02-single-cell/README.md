@@ -5,7 +5,8 @@ Develop a reproducible framework for comparing:
 - PCA and conventional machine learning
 - Multilayer perceptrons
 - Autoencoders and VAEs
-- scVI
+- scVI for RNA
+- [MultiVI for paired RNA and ATAC](../04_Generative_Models/MultiVI.md)
 - scGPT
 - Geneformer
 
